@@ -1,8 +1,14 @@
-# RASSID 10.0 · رصيد
-**Gestion de troupeaux · إدارة القطعان**<br>
-Windows 11 x64 · 1.0.2 · Français / العربية
+<p align="center"><img src="./rassid.png" width="112" height="112" alt="RASSID · رصيد"></p>
+<h1 align="center">RASSID · رصيد</h1>
+<p align="center" dir="rtl"><strong>قطيعي، رصيدي</strong></p>
+<p align="center">Gestion de troupeaux · إدارة القطعان<br>Windows 11 x64 · Français / العربية</p>
+<p align="center"><a href="https://github.com/mravensis/RASSID-Distribution/releases/latest/download/RASSID-Setup.exe"><img src="./telecharger.svg" width="475" alt="Télécharger RASSID pour Windows · تنزيل رصيد لويندوز"></a></p>
 
-## [⬇ Télécharger RASSID pour Windows · تنزيل رصيد لويندوز](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.2/RASSID-Setup.exe)
+## [Télécharger la version stable · تنزيل الإصدار المستقر](https://github.com/mravensis/RASSID-Distribution/releases/latest)
+
+Le bouton télécharge la dernière version stable publiée. Vérifiez son numéro sur la page de téléchargement.
+
+<div dir="rtl">يحمّل الزر أحدث إصدار مستقر منشور. تأكد من رقم الإصدار في صفحة التنزيل.</div>
 
 Un seul fichier, **RASSID-Setup.exe**. Aucun compte GitHub ni composant supplémentaire à installer. Gérez vos animaux, mouvements, soins et finances hors connexion.
 
@@ -34,9 +40,8 @@ Un seul fichier, **RASSID-Setup.exe**. Aucun compte GitHub ni composant supplém
 
 | Français | العربية |
 | --- | ---: |
-| [Guide rapide](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.2/Guide-FR.pdf) | [دليل البدء السريع](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.2/Guide-AR.pdf) |
-| [Manuel utilisateur](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.2/Manuel-FR.pdf) | [دليل المستخدم](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.2/Manuel-AR.pdf) |
+| [Guide rapide](https://github.com/mravensis/RASSID-Distribution/releases/latest/download/Guide-FR.pdf) | [دليل البدء السريع](https://github.com/mravensis/RASSID-Distribution/releases/latest/download/Guide-AR.pdf) |
+| [Manuel utilisateur](https://github.com/mravensis/RASSID-Distribution/releases/latest/download/Manuel-FR.pdf) | [دليل المستخدم](https://github.com/mravensis/RASSID-Distribution/releases/latest/download/Manuel-AR.pdf) |
 
-**SHA-256 · RASSID-Setup.exe · بصمة المثبّت**
 
-`C2BEABAE5C890BC377A38667C30456DD911C2166AB8C9995458F2168CB461C15`
+[Historique des versions · الإصدارات السابقة](https://github.com/mravensis/RASSID-Distribution/releases)

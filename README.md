@@ -1,16 +1,14 @@
 <p align="center"><img src="./rassid.png" width="112" height="112" alt="RASSID · رصيد"></p>
-<h1 align="center">RASSID · رصيد</h1>
+<h1 align="center">RASSID 11.0 · رصيد</h1>
 <p align="center" dir="rtl"><strong>قطيعي، رصيدي</strong></p>
 <p align="center">Gestion de troupeaux · إدارة القطعان<br>Windows 11 x64 · Français / العربية</p>
-<p align="center"><a href="https://github.com/mravensis/RASSID-Distribution/releases/latest/download/RASSID-Setup.exe"><img src="./telecharger.svg" width="475" alt="Télécharger RASSID pour Windows · تنزيل رصيد لويندوز"></a></p>
+<p align="center"><a href="https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.3/RASSID-Setup.exe"><img src="./telecharger.svg" width="475" alt="Télécharger RASSID pour Windows · تنزيل رصيد لويندوز"></a></p>
 
-## [Télécharger la version stable · تنزيل الإصدار المستقر](https://github.com/mravensis/RASSID-Distribution/releases/latest)
+## [⬇ Télécharger RASSID pour Windows · تنزيل رصيد لويندوز](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.3/RASSID-Setup.exe)
 
-Le bouton télécharge la dernière version stable publiée. Vérifiez son numéro sur la page de téléchargement.
+RASSID 11.0 · 1.0.3 · Windows x64. Récupération des préférences endommagées avant ouverture. Première utilisation du logiciel — lancez RASSID-Setup.exe. Depuis 1.0.2 — sauvegardez, appliquez la mise à jour signée dans Paramètres et vérifiez la réouverture en 1.0.3. Fermez RASSID puis lancez RASSID-Setup.exe pour installer le nouveau lanceur. Utilisez ensuite le raccourci RASSID 11.0. Conservez l’ancienne installation.
 
-<div dir="rtl">يحمّل الزر أحدث إصدار مستقر منشور. تأكد من رقم الإصدار في صفحة التنزيل.</div>
-
-Un seul fichier, **RASSID-Setup.exe**. Aucun compte GitHub ni composant supplémentaire à installer. Gérez vos animaux, mouvements, soins et finances hors connexion.
+**Installation neuve.** Un seul fichier, **RASSID-Setup.exe**. Aucun compte GitHub ni composant supplémentaire à installer. Gérez vos animaux, mouvements, soins et finances hors connexion.
 
 1. Fermez RASSID s’il est ouvert. Téléchargez le fichier ci-dessus et ouvrez-le par double-clic.
 2. Choisissez votre langue et suivez les indications. Lancez RASSID depuis le Bureau ou le menu Démarrer.
@@ -24,7 +22,9 @@ Un seul fichier, **RASSID-Setup.exe**. Aucun compte GitHub ni composant supplém
 
 ## البدء باستخدام رصيد
 
-يكفي تنزيل ملف <bdi>RASSID-Setup.exe</bdi> من الرابط أعلاه. لا تحتاج إلى حساب على GitHub أو تثبيت برامج إضافية. يمكنك متابعة الحيوانات والحركات والرعاية الصحية والماليات دون اتصال بالإنترنت.
+رصيد 11.0 · 1.0.3 · ويندوز 64 بت. استعادة الإعدادات التالفة قبل الفتح. عند الاستخدام لأول مرة شغّل RASSID-Setup.exe. للترقية من 1.0.2 أنشئ نسخة احتياطية وثبّت التحديث الموقّع من الإعدادات وتحقّق من إعادة الفتح بالإصدار 1.0.3. أغلق رصيد ثم شغّل RASSID-Setup.exe لتثبيت المشغّل الجديد. استخدم بعد ذلك اختصار رصيد 11.0 واحتفظ بالتثبيت السابق.
+
+**للتثبيت الأول** يكفي تنزيل ملف <bdi>RASSID-Setup.exe</bdi> من الرابط أعلاه. لا تحتاج إلى حساب على GitHub أو تثبيت برامج إضافية. يمكنك متابعة الحيوانات والحركات والرعاية الصحية والماليات دون اتصال بالإنترنت.
 
 1. أغلق رصيد إذا كان مفتوحًا، ثم انقر مرتين على الملف الذي نزّلته.
 2. اختر اللغة واتبع التعليمات. افتح رصيد من سطح المكتب أو من قائمة ابدأ.
@@ -40,8 +40,23 @@ Un seul fichier, **RASSID-Setup.exe**. Aucun compte GitHub ni composant supplém
 
 | Français | العربية |
 | --- | ---: |
-| [Guide rapide](https://github.com/mravensis/RASSID-Distribution/releases/latest/download/Guide-FR.pdf) | [دليل البدء السريع](https://github.com/mravensis/RASSID-Distribution/releases/latest/download/Guide-AR.pdf) |
-| [Manuel utilisateur](https://github.com/mravensis/RASSID-Distribution/releases/latest/download/Manuel-FR.pdf) | [دليل المستخدم](https://github.com/mravensis/RASSID-Distribution/releases/latest/download/Manuel-AR.pdf) |
+| [Guide rapide](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.3/Guide-FR.pdf) | [دليل البدء السريع](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.3/Guide-AR.pdf) |
+| [Manuel utilisateur](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.3/Manuel-FR.pdf) | [دليل المستخدم](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.3/Manuel-AR.pdf) |
 
+**SHA-256 · RASSID-Setup.exe · بصمة المثبّت**
 
-[Historique des versions · الإصدارات السابقة](https://github.com/mravensis/RASSID-Distribution/releases)
+`C701E790823484388DA854C5C47A0BF4B4014CDB98D4A2295691E4ED66FDCF26`
+
+[**Mise à jour signée depuis 1.0.2 · التحديث الموقّع من الإصدار 1.0.2**](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.3/RASSID-1.0.3-win-x64.rassid-update)
+
+### Portée des vérifications · نطاق التحقق
+
+La migration depuis 1.0.2 et la conservation des données locales ont été vérifiées sur un poste Windows 11 Famille. Les essais sur un poste vierge, la vérification visuelle complète des deux langues, la récupération des préférences après corruption, la restauration et la désinstallation en environnement isolé restent à confirmer sur ce lot. Un retour intégral à la version précédente n’a pas été testé. Conservez une sauvegarde indépendante avant la mise à jour.
+
+<div dir="rtl" lang="ar">
+
+تم التحقق من الترقية من الإصدار 1.0.2 والحفاظ على البيانات المحلية على جهاز يعمل بنظام ويندوز 11 المنزلي. لا يزال التحقق من التثبيت على جهاز خالٍ من الإصدارات السابقة، ومراجعة الواجهة بالكامل باللغتين، واستعادة الإعدادات التالفة، واسترجاع النسخ الاحتياطية وإلغاء التثبيت في بيئة معزولة، مطلوبًا لهذا الإصدار. لم تُختبر العودة الكاملة إلى الإصدار السابق. احتفظ بنسخة احتياطية مستقلة قبل التحديث.
+
+</div>
+
+[Version précédente 1.0.2 · الإصدار السابق](https://github.com/mravensis/RASSID-Distribution/releases/tag/v1.0.2)

@@ -4,6 +4,18 @@
 <p align="center">Gestion de troupeaux · إدارة القطعان<br>Windows 11 x64 · Français / العربية</p>
 <p align="center"><a href="https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.3/RASSID-Setup.exe"><img src="./telecharger.svg" width="475" alt="Télécharger RASSID pour Windows · تنزيل رصيد لويندوز"></a></p>
 
+### English · Your herd, from one season to the next
+
+RASSID helps livestock farmers keep track of every animal and the herd as a whole. Record births, treatments, purchases and sales, then see how your herd and your finances have changed over time. RASSID works offline on Windows, in French and Arabic.
+
+### Français · Votre troupeau au fil des saisons
+
+Avec RASSID, vous suivez chaque animal sans perdre de vue l’ensemble du troupeau. Notez les naissances, les soins, les achats et les ventes. D’une saison à l’autre, retrouvez l’évolution de vos effectifs, de vos recettes et de vos dépenses. RASSID fonctionne hors connexion sous Windows, en français et en arabe.
+
+<h3 dir="rtl">العربية · قطيعك موسمًا بعد موسم</h3>
+
+<p dir="rtl">مع <strong>رصيد</strong>، تتابع كل رأس من ماشيتك وتظلّ على دراية بأحوال القطيع كله. سجّل الولادات والعلاجات وعمليات البيع والشراء، وتابع كيف تتغيّر أعداد الماشية وإيراداتك ونفقاتك من موسم إلى آخر. يعمل رصيد على ويندوز باللغتين العربية والفرنسية دون الحاجة إلى اتصال بالإنترنت.</p>
+
 ## [⬇ Télécharger RASSID pour Windows · تنزيل رصيد لويندوز](https://github.com/mravensis/RASSID-Distribution/releases/download/v1.0.3/RASSID-Setup.exe)
 
 RASSID 11.0 · 1.0.3 · Windows x64. Récupération des préférences endommagées avant ouverture. Première utilisation du logiciel — lancez RASSID-Setup.exe. Depuis 1.0.2 — sauvegardez, appliquez la mise à jour signée dans Paramètres et vérifiez la réouverture en 1.0.3. Fermez RASSID puis lancez RASSID-Setup.exe pour installer le nouveau lanceur. Utilisez ensuite le raccourci RASSID 11.0. Conservez l’ancienne installation.
